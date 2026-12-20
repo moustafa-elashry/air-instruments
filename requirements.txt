@@ -1,0 +1,5 @@
+opencv-python>=4.11
+mediapipe==0.10.21
+numpy<2
+pygame>=2.6
+sounddevice>=0.5
